@@ -1,0 +1,360 @@
+{
+  "meta": {
+    "title": "认识几分之一",
+    "subtitle": "分一分、涂一涂、比一比，认识一种新的数",
+    "subject": "数学",
+    "grade": "三年级",
+    "textbook": "人教版三上 · 分数的初步认识",
+    "duration": 40,
+    "objectives": [
+      "通过分一分，理解「平均分」是用几分之一表示的前提",
+      "认识几分之一，会读、会写，知道分子、分母和分数线",
+      "会比较分子都是 1 的分数的大小，并能说清理由"
+    ]
+  },
+  "settings": { "theme": "playful", "difficulty": "standard" },
+  "sections": [
+    {
+      "id": "kp1",
+      "title": "先学会「平均分」",
+      "goal": "分清什么是平均分，什么不是平均分",
+      "minutes": 8,
+      "teacherNote": "从学生熟悉的分苹果导入：4 个苹果分给 2 人，每人 2 个，学生能用整数回答；再追问 1 个苹果分给 2 人怎么办，制造认知冲突。\n播放动画时在第 3 步停一停，请学生说说两种切法有什么不同，引出「每份同样多才叫平均分」。\n点图题完成后，请做错的学生说说自己的想法，重点纠正「只看份数不看大小」的误区。",
+      "blocks": [
+        { "type": "text", "body": "4 个苹果平均分给 2 个小朋友，每人 2 个。\n那 **1 个苹果**平均分给 2 个小朋友，每人分到多少呢？不够 1 个了，该用什么数来表示？\n今天我们来认识一种新的数——**分数**。" },
+        {
+          "type": "animation",
+          "id": "anim-even",
+          "title": "这样分，公平吗？",
+          "scene": {
+            "width": 600, "height": 300, "alt": "两张圆饼，一张被平均分成两份，一张被分成大小不同的两份",
+            "elements": [
+              { "id": "l1", "shape": "wedge", "cx": 170, "cy": 140, "r": 95, "start": 0, "end": 180, "fill": "a3", "stroke": "ink", "sw": 2.5 },
+              { "id": "l2", "shape": "wedge", "cx": 170, "cy": 140, "r": 95, "start": 180, "end": 360, "fill": "a3", "stroke": "ink", "sw": 2.5 },
+              { "id": "lt", "shape": "text", "x": 170, "y": 268, "text": "平均分", "size": 24, "fill": "ok", "opacity": 0 },
+              { "id": "r1", "shape": "wedge", "cx": 430, "cy": 140, "r": 95, "start": 0, "end": 110, "fill": "a1", "stroke": "ink", "sw": 2.5, "opacity": 0 },
+              { "id": "r2", "shape": "wedge", "cx": 430, "cy": 140, "r": 95, "start": 110, "end": 360, "fill": "a2", "stroke": "ink", "sw": 2.5, "opacity": 0 },
+              { "id": "rt", "shape": "text", "x": 430, "y": 268, "text": "不是平均分", "size": 24, "fill": "bad", "opacity": 0 }
+            ]
+          },
+          "steps": [
+            { "caption": "一张圆饼，要分给 2 个小朋友", "narration": "怎样分才公平呢？" },
+            { "caption": "沿着正中间切一刀", "narration": "两块大小完全一样，每人分到同样多。", "set": { "l1": { "tx": 14, "fill": "a1" }, "l2": { "tx": -14, "fill": "a2" } } },
+            { "caption": "每份分得同样多，叫作「平均分」", "set": { "lt": { "opacity": 1 } } },
+            { "caption": "如果这样切呢？", "narration": "看看右边这张饼的两块。", "set": { "r1": { "opacity": 1, "tx": 10, "ty": -7 }, "r2": { "opacity": 1, "tx": -10, "ty": 7 } } },
+            { "caption": "一块大、一块小，就不是平均分", "narration": "只有平均分，才能用今天学的分数来表示每一份。", "set": { "rt": { "opacity": 1 } } }
+          ]
+        },
+        { "type": "callout", "tone": "warn", "title": "易错提醒", "body": "分成几份还不够，**每份必须同样大**，才是平均分。" },
+        {
+          "type": "hotspot",
+          "id": "q-hot-even",
+          "prompt": "点出所有被**平均分成 4 份**的图形。",
+          "multiple": true,
+          "scene": {
+            "width": 640, "height": 230, "alt": "四个被分成 4 份的图形，其中两个是平均分",
+            "elements": [
+              { "id": "g1", "shape": "group", "children": [
+                { "shape": "wedge", "cx": 80, "cy": 100, "r": 62, "start": 0, "end": 90, "fill": "paper", "stroke": "ink", "sw": 2.5 },
+                { "shape": "wedge", "cx": 80, "cy": 100, "r": 62, "start": 90, "end": 180, "fill": "paper", "stroke": "ink", "sw": 2.5 },
+                { "shape": "wedge", "cx": 80, "cy": 100, "r": 62, "start": 180, "end": 270, "fill": "paper", "stroke": "ink", "sw": 2.5 },
+                { "shape": "wedge", "cx": 80, "cy": 100, "r": 62, "start": 270, "end": 360, "fill": "paper", "stroke": "ink", "sw": 2.5 }
+              ] },
+              { "id": "g2", "shape": "group", "children": [
+                { "shape": "wedge", "cx": 240, "cy": 100, "r": 62, "start": 0, "end": 60, "fill": "paper", "stroke": "ink", "sw": 2.5 },
+                { "shape": "wedge", "cx": 240, "cy": 100, "r": 62, "start": 60, "end": 180, "fill": "paper", "stroke": "ink", "sw": 2.5 },
+                { "shape": "wedge", "cx": 240, "cy": 100, "r": 62, "start": 180, "end": 250, "fill": "paper", "stroke": "ink", "sw": 2.5 },
+                { "shape": "wedge", "cx": 240, "cy": 100, "r": 62, "start": 250, "end": 360, "fill": "paper", "stroke": "ink", "sw": 2.5 }
+              ] },
+              { "id": "g3", "shape": "group", "children": [
+                { "shape": "rect", "x": 345, "y": 40, "w": 27.5, "h": 120, "fill": "paper", "stroke": "ink", "sw": 2.5 },
+                { "shape": "rect", "x": 372.5, "y": 40, "w": 27.5, "h": 120, "fill": "paper", "stroke": "ink", "sw": 2.5 },
+                { "shape": "rect", "x": 400, "y": 40, "w": 27.5, "h": 120, "fill": "paper", "stroke": "ink", "sw": 2.5 },
+                { "shape": "rect", "x": 427.5, "y": 40, "w": 27.5, "h": 120, "fill": "paper", "stroke": "ink", "sw": 2.5 }
+              ] },
+              { "id": "g4", "shape": "group", "children": [
+                { "shape": "rect", "x": 505, "y": 40, "w": 20, "h": 120, "fill": "paper", "stroke": "ink", "sw": 2.5 },
+                { "shape": "rect", "x": 525, "y": 40, "w": 30, "h": 120, "fill": "paper", "stroke": "ink", "sw": 2.5 },
+                { "shape": "rect", "x": 555, "y": 40, "w": 25, "h": 120, "fill": "paper", "stroke": "ink", "sw": 2.5 },
+                { "shape": "rect", "x": 580, "y": 40, "w": 35, "h": 120, "fill": "paper", "stroke": "ink", "sw": 2.5 }
+              ] },
+              { "shape": "text", "x": 80, "y": 202, "text": "①", "size": 26 },
+              { "shape": "text", "x": 240, "y": 202, "text": "②", "size": 26 },
+              { "shape": "text", "x": 400, "y": 202, "text": "③", "size": 26 },
+              { "shape": "text", "x": 560, "y": 202, "text": "④", "size": 26 }
+            ]
+          },
+          "targets": ["g1", "g2", "g3", "g4"],
+          "answer": ["g1", "g3"],
+          "answerLabel": "图①和图③",
+          "hint": "不光要数一数是不是 4 份，还要看看每一份是不是一样大。",
+          "explain": "图①和图③的 4 份大小完全相同，是平均分；图②和图④虽然也是 4 份，但有大有小，不是平均分。"
+        },
+        {
+          "type": "judge",
+          "id": "q-judge-cake",
+          "statement": "把一块蛋糕切成 2 块，每块一定是它的 $1/2$。",
+          "answer": false,
+          "hint": "想想动画里右边那张饼。",
+          "explain": "只有**平均分**成 2 份，每份才是 $1/2$；如果切得一大一小，就不能用 $1/2$ 表示。"
+        },
+        {
+          "type": "choice",
+          "id": "q-choice-cookie",
+          "level": 2,
+          "prompt": "8 块饼干分给 4 个小朋友，怎样分才是平均分？",
+          "options": ["每人 2 块", "两人各 3 块，两人各 1 块", "一人 5 块，其他人各 1 块"],
+          "answer": 0,
+          "optionFeedback": ["", "每人分到的块数不一样多，不是平均分。", "每人分到的块数不一样多，不是平均分。"],
+          "hint": "平均分就是每人分得同样多。",
+          "explain": "8 块平均分给 4 人，每人 2 块，每人分得同样多。"
+        }
+      ]
+    },
+    {
+      "id": "kp2",
+      "title": "认识几分之一",
+      "goal": "会读、会写几分之一，知道分子、分母、分数线",
+      "minutes": 12,
+      "teacherNote": "动画第 2 步后暂停，先让学生试着说「这一份是这张纸片的几分之一」，再出示写法。\n板书强调写法顺序：先写分数线，再写分母，最后写分子。\n动画最后一步说明「任意一份都是 $1/4$」，避免学生以为只有涂色那一份才是 $1/4$。\n配对题可请学生上台在大屏上操作，其他同学判断对错。",
+      "blocks": [
+        {
+          "type": "animation",
+          "id": "anim-quarter",
+          "title": "涂一涂，认识 1/4",
+          "scene": {
+            "width": 600, "height": 320, "alt": "圆形纸片平均分成 4 份，涂色 1 份，旁边写出分数 1/4 并标注各部分名称",
+            "elements": [
+              { "id": "q1", "shape": "wedge", "cx": 170, "cy": 160, "r": 115, "start": 0, "end": 90, "fill": "paper", "stroke": "ink", "sw": 2.5 },
+              { "id": "q2", "shape": "wedge", "cx": 170, "cy": 160, "r": 115, "start": 90, "end": 180, "fill": "paper", "stroke": "ink", "sw": 2.5 },
+              { "id": "q3", "shape": "wedge", "cx": 170, "cy": 160, "r": 115, "start": 180, "end": 270, "fill": "paper", "stroke": "ink", "sw": 2.5 },
+              { "id": "q4", "shape": "wedge", "cx": 170, "cy": 160, "r": 115, "start": 270, "end": 360, "fill": "paper", "stroke": "ink", "sw": 2.5 },
+              { "id": "fn", "shape": "text", "x": 400, "y": 104, "text": "1", "size": 58, "fill": "primary", "opacity": 0 },
+              { "id": "fl", "shape": "line", "x1": 362, "y1": 160, "x2": 438, "y2": 160, "sw": 5, "stroke": "ink", "opacity": 0 },
+              { "id": "fd", "shape": "text", "x": 400, "y": 218, "text": "4", "size": 58, "fill": "ink", "opacity": 0 },
+              { "id": "a1", "shape": "arrow", "x1": 486, "y1": 104, "x2": 436, "y2": 104, "stroke": "muted", "sw": 2.5, "head": 11, "opacity": 0 },
+              { "id": "a2", "shape": "arrow", "x1": 486, "y1": 160, "x2": 446, "y2": 160, "stroke": "muted", "sw": 2.5, "head": 11, "opacity": 0 },
+              { "id": "a3", "shape": "arrow", "x1": 486, "y1": 218, "x2": 436, "y2": 218, "stroke": "muted", "sw": 2.5, "head": 11, "opacity": 0 },
+              { "id": "t1", "shape": "text", "x": 494, "y": 104, "text": "分子", "anchor": "start", "size": 22, "opacity": 0 },
+              { "id": "t2", "shape": "text", "x": 494, "y": 160, "text": "分数线", "anchor": "start", "size": 22, "opacity": 0 },
+              { "id": "t3", "shape": "text", "x": 494, "y": 218, "text": "分母", "anchor": "start", "size": 22, "opacity": 0 }
+            ]
+          },
+          "steps": [
+            { "caption": "一张圆形纸片，平均分成了 4 份", "narration": "4 份大小完全一样。" },
+            { "caption": "涂出其中的 1 份", "set": { "q1": { "fill": "primary", "tx": 9, "ty": -9 } } },
+            { "caption": "这 1 份是这张纸片的四分之一，写作 $1/4$", "set": { "fn": { "opacity": 1 }, "fl": { "opacity": 1 }, "fd": { "opacity": 1 } } },
+            { "caption": "认识分数的各部分", "narration": "分母 4 表示**平均分成 4 份**；分子 1 表示**取其中的 1 份**；中间的横线叫分数线。", "set": { "a1": { "opacity": 1 }, "a2": { "opacity": 1 }, "a3": { "opacity": 1 }, "t1": { "opacity": 1 }, "t2": { "opacity": 1 }, "t3": { "opacity": 1 } } },
+            { "caption": "每一份都是这张纸片的 $1/4$", "narration": "任意一份都是 $1/4$，4 个 $1/4$ 合起来就是整张纸片。", "set": { "q1": { "fill": "a1", "tx": 0, "ty": 0 }, "q2": { "fill": "a2" }, "q3": { "fill": "a3" }, "q4": { "fill": "a4" } } }
+          ]
+        },
+        { "type": "callout", "tone": "key", "title": "怎样写、怎样读", "body": "写 $1/4$ 时：先写**分数线**，再写**分母**，最后写**分子**。\n$1/4$ 读作：四分之一（先读分母，再读分子）。" },
+        {
+          "type": "fill",
+          "id": "q-fill-quarter",
+          "prompt": "看动画填一填。",
+          "text": "把一张圆形纸片平均分成 4 份，每份是它的 [[1]]（写分数），读作 [[2]]。",
+          "blanks": [ { "answers": ["1/4"], "numeric": true }, { "answers": ["四分之一"] } ],
+          "hint": "分母写平均分的份数，分子写取的份数；可以输入 1/4。",
+          "explain": "平均分成 4 份，取 1 份，就是 $1/4$，读作四分之一。"
+        },
+        {
+          "type": "match",
+          "id": "q-match-frac",
+          "prompt": "把每种分法和对应的分数配成一对。",
+          "pairs": [
+            { "left": "平均分成 2 份，取 1 份", "right": "$1/2$" },
+            { "left": "平均分成 3 份，取 1 份", "right": "$1/3$" },
+            { "left": "平均分成 5 份，取 1 份", "right": "$1/5$" },
+            { "left": "平均分成 8 份，取 1 份", "right": "$1/8$" }
+          ],
+          "hint": "平均分成几份，分母就是几。",
+          "explain": "分母表示平均分的份数，分子 1 表示取其中的 1 份。"
+        },
+        {
+          "type": "pick",
+          "id": "q-pick-unit",
+          "level": 2,
+          "prompt": "点选出所有「几分之一」（分子是 1）的分数。",
+          "display": "chips",
+          "text": "*$1/2$|$2/3$|*$1/9$|$3/4$|*$1/6$|$5/8$|*$1/100$",
+          "hint": "只看分数线上面的数，是 1 的才符合要求。",
+          "explain": "$1/2$、$1/9$、$1/6$、$1/100$ 的分子都是 1，是几分之一；其他分数的分子不是 1。"
+        }
+      ]
+    },
+    {
+      "id": "kp3",
+      "title": "比一比几分之一的大小",
+      "goal": "会比较分子都是 1 的分数的大小，并说出理由",
+      "minutes": 10,
+      "teacherNote": "先让学生凭直觉猜 $1/2$ 和 $1/4$ 谁大，很多学生会因为 4 比 2 大而猜错，这正是本节要突破的点。\n用纸条动画验证：同样长的纸条，分的份数越多，每份越短。\n归纳规律时要补充前提：比较的是**同一个整体**（或同样大的整体）。挑战题「哥哥和弟弟吃蛋糕」可用来检验学生能否在情境中迁移。",
+      "blocks": [
+        {
+          "type": "animation",
+          "id": "anim-compare",
+          "title": "同样长的纸条，比一比",
+          "scene": {
+            "width": 600, "height": 300, "alt": "两张同样长的纸条，一张平均分成 2 份，一张平均分成 4 份，比较涂色部分",
+            "elements": [
+              { "id": "ta", "shape": "text", "x": 60, "y": 38, "text": "平均分成 2 份，涂 1 份", "anchor": "start", "size": 20, "opacity": 0 },
+              { "id": "barA", "shape": "rect", "x": 60, "y": 58, "w": 480, "h": 56, "fill": "paper", "stroke": "ink", "sw": 2.5 },
+              { "id": "hA", "shape": "rect", "x": 60, "y": 58, "w": 0, "h": 56, "fill": "a1", "stroke": "ink", "sw": 2.5 },
+              { "id": "dA", "shape": "line", "x1": 300, "y1": 58, "x2": 300, "y2": 114, "sw": 2.5, "opacity": 0 },
+              { "id": "la", "shape": "text", "x": 180, "y": 86, "text": "1/2", "size": 26, "opacity": 0 },
+              { "id": "tb", "shape": "text", "x": 60, "y": 160, "text": "平均分成 4 份，涂 1 份", "anchor": "start", "size": 20, "opacity": 0 },
+              { "id": "barB", "shape": "rect", "x": 60, "y": 180, "w": 480, "h": 56, "fill": "paper", "stroke": "ink", "sw": 2.5 },
+              { "id": "hB", "shape": "rect", "x": 60, "y": 180, "w": 0, "h": 56, "fill": "a2", "stroke": "ink", "sw": 2.5 },
+              { "id": "dB1", "shape": "line", "x1": 180, "y1": 180, "x2": 180, "y2": 236, "sw": 2.5, "opacity": 0 },
+              { "id": "dB2", "shape": "line", "x1": 300, "y1": 180, "x2": 300, "y2": 236, "sw": 2.5, "opacity": 0 },
+              { "id": "dB3", "shape": "line", "x1": 420, "y1": 180, "x2": 420, "y2": 236, "sw": 2.5, "opacity": 0 },
+              { "id": "lb", "shape": "text", "x": 120, "y": 208, "text": "1/4", "size": 26, "opacity": 0 },
+              { "id": "c1", "shape": "line", "x1": 180, "y1": 50, "x2": 180, "y2": 246, "stroke": "bad", "sw": 2.5, "dash": "7 6", "opacity": 0 },
+              { "id": "c2", "shape": "line", "x1": 300, "y1": 50, "x2": 300, "y2": 246, "stroke": "bad", "sw": 2.5, "dash": "7 6", "opacity": 0 },
+              { "id": "res", "shape": "text", "x": 300, "y": 276, "text": "1/2 > 1/4", "size": 28, "fill": "primary", "opacity": 0 }
+            ]
+          },
+          "steps": [
+            { "caption": "两张同样长的纸条", "narration": "猜一猜：$1/2$ 和 $1/4$，谁大？" },
+            { "caption": "第一张平均分成 2 份，涂其中 1 份", "set": { "ta": { "opacity": 1 }, "dA": { "opacity": 1 }, "hA": { "w": 240 }, "la": { "opacity": 1 } } },
+            { "caption": "第二张平均分成 4 份，涂其中 1 份", "set": { "tb": { "opacity": 1 }, "dB1": { "opacity": 1 }, "dB2": { "opacity": 1 }, "dB3": { "opacity": 1 }, "hB": { "w": 120 }, "lb": { "opacity": 1 } } },
+            { "caption": "比一比涂色部分的长短", "narration": "$1/2$ 的涂色部分更长，所以 $1/2$ > $1/4$。\n分的份数越多，每一份就越小。", "set": { "c1": { "opacity": 1 }, "c2": { "opacity": 1 }, "res": { "opacity": 1 } } }
+          ]
+        },
+        { "type": "callout", "tone": "key", "title": "比较规律", "body": "同一个整体，分子都是 1 时：**分母越大，分数越小**。" },
+        {
+          "type": "choice",
+          "id": "q-choice-cmp",
+          "prompt": "比较大小：$1/6$ ○ $1/9$，○ 里应该填什么？",
+          "options": [">", "<", "="],
+          "answer": 0,
+          "optionFeedback": ["", "分子都是 1 时，分母越大，分数反而越小哦。", "两个分数的分母不同，大小不相等。"],
+          "hint": "平均分成 6 份和平均分成 9 份，哪种分法每份更大？",
+          "explain": "分子都是 1，分母 6 比 9 小，平均分的份数少，每份就大，所以 $1/6$ > $1/9$。"
+        },
+        {
+          "type": "sort",
+          "id": "q-sort-unit",
+          "prompt": "把这些分数按**从小到大**的顺序排一排。",
+          "items": ["$1/8$", "$1/5$", "$1/3$", "$1/2$"],
+          "orientation": "horizontal",
+          "ends": ["最小", "最大"],
+          "hint": "分子都是 1，分母越大，分数越小。",
+          "explain": "分母从大到小是 8、5、3、2，所以 $1/8$ < $1/5$ < $1/3$ < $1/2$。"
+        },
+        {
+          "type": "categorize",
+          "id": "q-cat-fifth",
+          "level": 2,
+          "prompt": "和 $1/5$ 比一比，把卡片放进正确的框里。",
+          "buckets": [ { "id": "big", "label": "比 $1/5$ 大" }, { "id": "small", "label": "比 $1/5$ 小" } ],
+          "items": [
+            { "text": "$1/2$", "bucket": "big" },
+            { "text": "$1/3$", "bucket": "big" },
+            { "text": "$1/4$", "bucket": "big" },
+            { "text": "$1/6$", "bucket": "small" },
+            { "text": "$1/8$", "bucket": "small" },
+            { "text": "$1/10$", "bucket": "small" }
+          ],
+          "hint": "分母比 5 小的分数更大，分母比 5 大的分数更小。",
+          "explain": "$1/2$、$1/3$、$1/4$ 的分母比 5 小，所以比 $1/5$ 大；$1/6$、$1/8$、$1/10$ 的分母比 5 大，所以比 $1/5$ 小。"
+        },
+        {
+          "type": "choice",
+          "id": "q-choice-cake",
+          "level": 3,
+          "prompt": "两块同样大的蛋糕，哥哥吃了一块的 $1/3$，弟弟吃了另一块的 $1/4$。谁吃得多？",
+          "options": ["哥哥", "弟弟", "一样多"],
+          "answer": 0,
+          "optionFeedback": ["", "4 比 3 大，但 $1/4$ 比 $1/3$ 小哦。", "$1/3$ 和 $1/4$ 大小不同。"],
+          "hint": "蛋糕一样大，比较 $1/3$ 和 $1/4$ 就可以。",
+          "explain": "两块蛋糕一样大，$1/3$ > $1/4$，所以哥哥吃得多。"
+        },
+        {
+          "type": "fill",
+          "id": "q-fill-rope",
+          "level": 3,
+          "prompt": "动手想一想。",
+          "text": "把一根绳子对折，再对折，每段是这根绳子的 [[1]]。",
+          "blanks": [ { "answers": ["1/4"], "numeric": true } ],
+          "hint": "对折一次分成几段？再对折一次呢？可以拿一根绳子试一试。",
+          "explain": "对折一次平均分成 2 段，再对折就平均分成 4 段，每段是这根绳子的 $1/4$。"
+        }
+      ]
+    },
+    {
+      "id": "quiz",
+      "kind": "quiz",
+      "title": "闯关小测",
+      "goal": "检验今天学会了多少",
+      "minutes": 7,
+      "teacherNote": "建议学生独立完成，教师巡视记录典型错误。完成后打开「学习报告」页，集中讲评一次答对率较低的题目。\n第 6 题是挑战题，用来检验学生是否理解「同一个整体」这个前提，可作为课后延伸讨论。",
+      "blocks": [
+        { "type": "judge", "id": "z1", "statement": "$1/7$ 读作七分之一。", "answer": true, "hint": "先读分母，再读分子。", "explain": "$1/7$ 的分母是 7、分子是 1，读作七分之一。" },
+        {
+          "type": "choice", "id": "z2",
+          "prompt": "哪个分数表示「平均分成 6 份，取其中 1 份」？",
+          "options": ["$1/6$", "$1/5$", "$1/3$"], "answer": 0,
+          "hint": "平均分成几份，分母就是几。",
+          "explain": "平均分成 6 份，分母是 6；取 1 份，分子是 1，所以是 $1/6$。"
+        },
+        {
+          "type": "fill", "id": "z3",
+          "prompt": "填一填。",
+          "text": "在 $1/5$ 中，分母是 [[1]]，表示平均分成 [[2]] 份；分子是 [[3]]。",
+          "blanks": [ { "answers": ["5", "五"], "numeric": true }, { "answers": ["5", "五"], "numeric": true }, { "answers": ["1", "一"], "numeric": true } ],
+          "hint": "分数线下面是分母，上面是分子。",
+          "explain": "$1/5$ 的分母是 5，表示平均分成 5 份；分子是 1，表示取其中 1 份。"
+        },
+        {
+          "type": "choice", "id": "z4", "multiple": true,
+          "prompt": "下面哪些说法是正确的？（多选）",
+          "options": ["$1/2$ > $1/3$", "$1/10$ > $1/9$", "同一个整体，分子都是 1 时，分母越大，分数越小", "分数线上面的数叫作分母"],
+          "answer": [0, 2],
+          "optionFeedback": ["", "分母 10 比 9 大，所以 $1/10$ 比 $1/9$ 小。", "", "分数线上面的数叫分子，下面的数才叫分母。"],
+          "hint": "一条一条判断，可以回想纸条动画。",
+          "explain": "第 1、3 条正确。$1/10$ < $1/9$；分数线上面的数叫分子。"
+        },
+        {
+          "type": "sort", "id": "z5", "level": 2,
+          "prompt": "按**从大到小**的顺序排一排。",
+          "items": ["$1/3$", "$1/4$", "$1/7$", "$1/9$"],
+          "orientation": "horizontal", "ends": ["最大", "最小"],
+          "hint": "从大到小，就是分母从小到大。",
+          "explain": "分母越小，分数越大：$1/3$ > $1/4$ > $1/7$ > $1/9$。"
+        },
+        {
+          "type": "judge", "id": "z6", "level": 3,
+          "statement": "一张纸的 $1/4$，一定比另一张纸的 $1/2$ 小。",
+          "answer": false,
+          "hint": "两张纸一样大吗？题目没有说哦。",
+          "explain": "只有在同一个整体（或同样大的整体）中比较，$1/4$ 才比 $1/2$ 小。如果第一张纸比第二张大很多，它的 $1/4$ 可能比小纸的 $1/2$ 还大。"
+        }
+      ]
+    },
+    {
+      "id": "sum",
+      "kind": "summary",
+      "title": "我学会了什么",
+      "minutes": 3,
+      "teacherNote": "请学生先自己说一说本节课的收获，再翻卡核对。最后留一个生活任务：回家找一找哪里能用到几分之一。",
+      "blocks": [
+        {
+          "type": "flipcards",
+          "title": "翻翻卡：说一说，再翻过来核对",
+          "cards": [
+            { "front": "什么是平均分？", "back": "每份分得**同样多**，才叫平均分。" },
+            { "front": "$1/4$ 的分母 4", "back": "表示把一个整体**平均分成 4 份**。" },
+            { "front": "$1/4$ 的分子 1", "back": "表示取其中的 **1 份**。" },
+            { "front": "怎样比较几分之一？", "back": "同一个整体，分子都是 1 时，**分母越大，分数越小**。" }
+          ]
+        },
+        {
+          "type": "callout", "tone": "think", "title": "生活小任务",
+          "body": "切西瓜、分披萨、折纸……你能找出一个用「几分之一」表示的例子吗？",
+          "reveal": "例如：把一张披萨平均切成 8 块，吃掉 1 块，就是吃了这张披萨的 $1/8$。"
+        }
+      ]
+    }
+  ]
+}

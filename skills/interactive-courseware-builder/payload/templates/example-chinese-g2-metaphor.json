@@ -1,0 +1,176 @@
+{
+  "meta": {
+    "title": "认识比喻句",
+    "subtitle": "找一找、比一比，发现会打比方的句子",
+    "subject": "语文",
+    "grade": "二年级",
+    "duration": 35,
+    "objectives": [
+      "知道比喻句是把一样东西比作另一样东西",
+      "能从句子里找出被比的东西和用来比的东西",
+      "能分清比喻句和「像」字的其他用法"
+    ]
+  },
+  "settings": { "theme": "fresh", "difficulty": "standard" },
+  "sections": [
+    {
+      "id": "c1",
+      "title": "什么是比喻句",
+      "goal": "知道比喻句是在打比方",
+      "minutes": 10,
+      "teacherNote": "先出示《小小的船》中的句子，请学生闭眼想象月亮的样子。\n动画第 3 步停下来问：月亮和小船哪里像？引导学生说出「都是弯弯的」。\n强调：两样东西不一样，但有相像的地方，才能打比方。",
+      "blocks": [
+        { "type": "text", "body": "读一读：**弯弯的月亮像小小的船。**\n月亮和小船，是两样不一样的东西，可它们有一个地方很像。是哪里呢？" },
+        {
+          "type": "animation",
+          "id": "anim-moon",
+          "title": "月亮和小船",
+          "scene": {
+            "width": 600, "height": 300, "alt": "弯弯的月亮和小船并排，中间出现一个像字",
+            "elements": [
+              { "id": "moon", "shape": "path", "d": "M130 50 A72 72 0 0 0 130 194 A104 104 0 0 1 130 50 Z", "fill": "a2", "stroke": "ink", "sw": 2.5 },
+              { "id": "ml", "shape": "text", "x": 110, "y": 230, "text": "月亮", "size": 24 },
+              { "id": "boat", "shape": "group", "opacity": 0, "children": [
+                { "shape": "line", "x1": 450, "y1": 60, "x2": 450, "y2": 138, "sw": 3 },
+                { "shape": "polygon", "points": "456,66 456,134 516,134", "fill": "a3", "stroke": "ink", "sw": 2.5 },
+                { "shape": "path", "d": "M350 140 Q450 228 550 140 Z", "fill": "a1", "stroke": "ink", "sw": 2.5 }
+              ] },
+              { "id": "bl", "shape": "text", "x": 450, "y": 230, "text": "小船", "size": 24, "opacity": 0 },
+              { "id": "like", "shape": "text", "x": 285, "y": 128, "text": "像", "size": 56, "fill": "primary", "opacity": 0 },
+              { "id": "sent", "shape": "text", "x": 300, "y": 276, "text": "弯弯的月亮像小小的船。", "size": 24, "fill": "primary", "opacity": 0 }
+            ]
+          },
+          "steps": [
+            { "caption": "这是弯弯的月亮" },
+            { "caption": "这是小小的船", "set": { "boat": { "opacity": 1 }, "bl": { "opacity": 1 } } },
+            { "caption": "它们哪里像？", "narration": "月亮是弯弯的，船也是弯弯的，样子很像。", "set": { "moon": { "fill": "a1" }, "like": { "opacity": 1 } } },
+            { "caption": "把月亮比作小船，这就是比喻句", "set": { "sent": { "opacity": 1 } } }
+          ]
+        },
+        { "type": "callout", "tone": "key", "title": "记一记", "body": "把一样东西**比作**另一样东西，它们有相像的地方，这样的句子叫**比喻句**。" },
+        {
+          "type": "pick",
+          "id": "q-pick-moon",
+          "prompt": "点出句子里「被比的东西」和「用来比的东西」。",
+          "text": "弯弯的|*月亮|像|小小的|*船|。",
+          "hint": "谁像谁？找到这两样东西。",
+          "explain": "这句话把**月亮**比作**船**。"
+        },
+        {
+          "type": "pick",
+          "id": "q-pick-cloud",
+          "prompt": "再找一找：被比的和用来比的分别是什么？",
+          "text": "天上的|*白云|像|一团团|*棉花糖|。",
+          "hint": "「像」字前面和后面各找一个。",
+          "explain": "这句话把**白云**比作**棉花糖**，它们都是白白的、软软的。"
+        },
+        {
+          "type": "judge",
+          "id": "q-judge-dad",
+          "level": 2,
+          "statement": "「我长得像爸爸。」是比喻句。",
+          "answer": false,
+          "hint": "我和爸爸，是不是两样不一样的东西？",
+          "explain": "我和爸爸都是人，这是说长相相似，不是把一样东西比作另一样东西，所以不是比喻句。"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "title": "找一找比喻句",
+      "goal": "分清比喻句和「像」字的其他用法",
+      "minutes": 12,
+      "teacherNote": "归类题完成后，请学生说说「我好像在哪里见过他」为什么不是比喻句（这里的「好像」是猜测）。\n配对题可以让学生先读左边的半句，再大声说出完整句子。",
+      "blocks": [
+        { "type": "callout", "tone": "warn", "title": "小心", "body": "有「像」字的句子不一定是比喻句：\n- 「妹妹长得像妈妈」是说长相相似\n- 「他好像生病了」是猜一猜" },
+        {
+          "type": "categorize",
+          "id": "q-cat-sent",
+          "prompt": "把句子放进对的框里。",
+          "buckets": [ { "id": "yes", "label": "是比喻句" }, { "id": "no", "label": "不是比喻句" } ],
+          "items": [
+            { "text": "荷叶像一把把绿色的大伞。", "bucket": "yes" },
+            { "text": "星星像一颗颗宝石。", "bucket": "yes" },
+            { "text": "妹妹长得像妈妈。", "bucket": "no" },
+            { "text": "我好像在哪里见过他。", "bucket": "no" }
+          ],
+          "hint": "想一想：是不是把一样东西比作另一样不同的东西？",
+          "explain": "荷叶比作大伞、星星比作宝石，是比喻句；妹妹像妈妈是说长得相似，「好像见过」是猜测，都不是比喻句。"
+        },
+        {
+          "type": "match",
+          "id": "q-match-half",
+          "prompt": "给前半句找到合适的后半句。",
+          "pairs": [
+            { "left": "荷叶圆圆的，像", "right": "绿色的大伞" },
+            { "left": "雪花轻轻飘，像", "right": "白色的羽毛" },
+            { "left": "星星一闪一闪，像", "right": "眨着的眼睛" }
+          ],
+          "hint": "想想它们的样子：圆圆的、轻轻的、一闪一闪的。",
+          "explain": "荷叶和伞都是圆的；雪花和羽毛都很轻；星星一闪一闪像眨眼睛。"
+        },
+        {
+          "type": "choice",
+          "id": "q-choice-which",
+          "level": 3,
+          "prompt": "下面哪句话是比喻句？",
+          "options": ["小猫的眼睛像两颗玻璃球。", "小猫跑得比小狗快。", "小猫好像饿了。"],
+          "answer": 0,
+          "optionFeedback": ["", "这是在比谁跑得快，不是打比方。", "「好像」在这里是猜一猜。"],
+          "hint": "找一找哪句把一样东西比作了另一样东西。",
+          "explain": "第一句把小猫的眼睛比作玻璃球，都是圆圆的、亮亮的，是比喻句。"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "kind": "quiz",
+      "title": "闯关小测",
+      "goal": "看看你学会了没有",
+      "minutes": 8,
+      "teacherNote": "学生独立完成，完成后在学习报告页讲评。",
+      "blocks": [
+        { "type": "judge", "id": "z1", "statement": "「太阳像一个大火球。」是比喻句。", "answer": true, "hint": "太阳被比作了什么？", "explain": "把太阳比作大火球，它们都又红又热，是比喻句。" },
+        {
+          "type": "choice", "id": "z2",
+          "prompt": "「飘落的树叶像（　）。」填哪个最合适？",
+          "options": ["一只只蝴蝶", "一本本书", "一杯杯水"], "answer": 0,
+          "hint": "树叶飘下来时是什么样子的？",
+          "explain": "树叶在空中飘呀飘，像蝴蝶在飞。"
+        },
+        {
+          "type": "pick", "id": "z3", "level": 2,
+          "prompt": "点出被比的东西和用来比的东西。",
+          "text": "|*小草|从土里钻出来，像|*一根根绿色的针|。",
+          "hint": "谁像什么？",
+          "explain": "把小草比作绿色的针，都是细细的、尖尖的。"
+        },
+        {
+          "type": "judge", "id": "z4", "level": 3,
+          "statement": "「弟弟像哥哥一样爱看书。」是比喻句。",
+          "answer": false,
+          "hint": "弟弟和哥哥是不同种类的东西吗？",
+          "explain": "这是说弟弟和哥哥一样爱看书，是同类比较，不是比喻句。"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "kind": "summary",
+      "title": "我学会了",
+      "minutes": 5,
+      "teacherNote": "翻卡回顾，然后布置生活小任务：找一找课外书里的比喻句。",
+      "blocks": [
+        {
+          "type": "flipcards",
+          "cards": [
+            { "front": "什么是比喻句？", "back": "把一样东西比作另一样东西，它们有相像的地方。" },
+            { "front": "「妹妹长得像妈妈」", "back": "不是比喻句，是说长得相似。" },
+            { "front": "「他好像生病了」", "back": "不是比喻句，是猜一猜。" }
+          ]
+        },
+        { "type": "callout", "tone": "think", "title": "说一说", "body": "看看窗外，你能用「像」说一句比喻句吗？", "reveal": "例如：天上的白云像一群小绵羊。" }
+      ]
+    }
+  ]
+}
